@@ -226,6 +226,11 @@ nav.dock a{font-size:13px}
 footer{display:block;font-size:12.5px}footer p{margin:7px 0}
 @media(max-width:1119px){.hero{grid-template-columns:1fr 1.4fr;gap:18px}.hero p{font-size:15px}.w7,.w5{grid-column:span 6}#world button{aspect-ratio:1;font-size:10px}.panel{padding:16px}}
 @media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:28px}.hero p{max-width:none}.w7,.w5{grid-column:span 12}#ranking{grid-template-columns:1fr}.mapbox{padding:12px}#world{gap:2px}#world button{font-size:9px;aspect-ratio:.7;border-radius:5px 5px 5px 1px}.avatars{gap:8px}.reply{padding:11px}.reply b{font-size:25px}#summary{gap:18px}.dock a{padding:0 10px}.hero{gap:20px}.fine{font-size:12.5px}.rank{min-height:35px}.stack span{font-size:10px}}
+
+.technologies{display:flex;flex-wrap:wrap;align-items:center;gap:8px 25px;width:100%;border-top:1px solid var(--line);padding:16px 0 10px;font-size:13px}
+.technologies div{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.technologies strong{font-weight:650;color:var(--ink)}
+.technologies b{font-weight:600;background:#ffffffb5;color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:3px 10px}
 </style>
 <!--
 Copyright 2021 The Urbanist Project Authors (https://github.com/coreyhu/Urbanist)
@@ -344,7 +349,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <section class="panel w5" id="trust"><div class="row"><h2>Trust in AI regulators</h2><select id="trustplace" aria-label="Trust by country"></select></div><p class="fine">Trust in the US, China, the EU and respondents’ own country to regulate AI effectively.</p><div id="trustChart"></div><p id="trustnote"></p><p class="fine" id="limits"></p></section>
 </div>
 <section class="panel" id="method"><h2>How we tested the pattern</h2><p id="methodtext"></p><details><summary>What the scores mean</summary><p id="scores"></p><p>Survey weights apply to the percentages. Each country contributes equally to the mean gap. Intervals resample respondents within each country and age band. They do not capture all survey design effects or adjust for multiple comparisons. Age differences in one survey cannot separate generation from life stage.</p></details></section>
-<footer><p>Analysis by John Champion, Paras Yadav, Samuel Djanogly and Shaohui Fu · Dashboard by Paras Yadav · <a href="Vibe_Check_Report.pdf">Read the report</a></p>
+<footer>
+  <div class="technologies">
+    <div><strong>Analysis</strong><b>Python</b></div>
+    <div><strong>Dashboard</strong><b>HTML</b><b>CSS</b><b>JavaScript</b></div>
+  </div>
+  <p>Analysis by John Champion, Paras Yadav, Samuel Djanogly and Shaohui Fu · Dashboard by Paras Yadav · <a href="Vibe_Check_Report.pdf">Read the report</a></p>
 <p>Source: <a href="https://www.pewresearch.org/global/dataset/spring-2025-survey-data/">Spring 2025 Survey Data</a>. Pew Research Center, Washington, D.C.</p><p>Pew Research Center bears no responsibility for the analyses or interpretations of the data presented here. The opinions expressed herein, including any implications for policy, are those of the author and not of Pew Research Center.</p></footer>
 </main>
 <nav class="dock glass" id="dock"><a href="#top">Overview</a><a href="#models">Models</a><a href="#countries">Countries</a><a href="#trust">Trust</a></nav>

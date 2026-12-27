@@ -7,6 +7,10 @@ Younger adults reported greater AI awareness in all 24 countries studied. Yet a 
 
 [Open dashboard](https://paras-an.github.io/vibe_check_ai_attitudes/) · [Read the PDF](docs/Vibe_Check_Report.pdf) · [Aggregate results](docs/results.json) · [Method and checks](docs/method.md)
 
+**Analysis and tools** · Python with pandas, NumPy, scikit-learn and Matplotlib for survey analysis, modelling and visualisation.
+
+**Interactive dashboard** · HTML for structure, CSS for layout and styling, and JavaScript for charts and filters.
+
 ![Vibe Check country comparison and prediction results](docs/preview.png)
 
 ## The question
