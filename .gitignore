@@ -1,0 +1,10 @@
+data/
+*.csv
+*.sav
+.env*
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+figures/*
+!figures/.gitkeep
+.venv/
